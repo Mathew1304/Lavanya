@@ -22,7 +22,7 @@ export const portfolioConfig = {
     { label: "B.Tech CGPA", value: "8.6" },
     { label: "Predictive Accuracy", value: "92%" },
     { label: "Process Optimization", value: "25%" },
-    { label: "Certifications", value: "5" }
+    { label: "Certifications", value: "6" }
   ],
 
   // Skills organized by category matching her resume
@@ -107,11 +107,12 @@ export const portfolioConfig = {
 
   // Professional Certifications
   certifications: [
-    { name: "Git for developers using github", issuer: "Coursera" },
-    { name: "Data Analytics", issuer: "Novitech" },
-    { name: "Power BI", issuer: "SimpliLearn" },
-    { name: "Machine Learning", issuer: "IBM" },
-    { name: "NLP", issuer: "Udemy" }
+    { name: "Scrum Fundamentals", issuer: "Scrum Alliance" },
+    { name: "Azure DevOps", issuer: "Microsoft" },
+    { name: "Linux Essentials", issuer: "Linux Foundation" },
+    { name: "Algorithm Design Paradigms", issuer: "Coursera" },
+    { name: "Power Apps", issuer: "Microsoft" },
+    { name: "AWS Cloud Practitioner", issuer: "Amazon Web Services" }
   ],
 
   // Theme configurations for high-tech data vibe

@@ -18,7 +18,12 @@ import {
   AlertCircle,
   GitFork,
   Star,
-  Send
+  Send,
+  Zap,
+  Layers,
+  BarChart3,
+  Users,
+  Cloud
 } from 'lucide-react'
 import { portfolioConfig } from './portfolioConfig'
 import './App.css'
@@ -647,39 +652,174 @@ function App() {
         <div className="highlight-projects-grid">
           <article className="highlight-project-card glass-panel">
             <div className="highlight-project-header">
-              <span className="highlight-project-role">Role: Front-end Developer</span>
+              <span className="highlight-project-role">Role: Full-Stack Developer</span>
               <div className="project-icon-wrapper" style={{ background: 'rgba(var(--primary-rgb), 0.05)', color: 'var(--primary)', padding: '8px', borderRadius: '4px' }}>
-                <Code size={18} />
+                <Brain size={18} />
               </div>
             </div>
-            <h3 className="highlight-project-title">Cloth Mapping System</h3>
+            <h3 className="highlight-project-title">AI Chatbot / LLM System</h3>
             <p className="highlight-project-desc">
-              Designed a web platform to streamline the collection, organization, and distribution of clothing donations during disasters, improving efficiency and delivery processes.
+              Built an intelligent conversational AI system powered by large language models, enabling context-aware responses and seamless natural language interactions for enterprise use cases.
             </p>
             <div className="highlight-project-tech">
-              <span className="highlight-project-tech-tag">HTML</span>
-              <span className="highlight-project-tech-tag">CSS</span>
+              <span className="highlight-project-tech-tag">Python</span>
+              <span className="highlight-project-tech-tag">LLM</span>
+              <span className="highlight-project-tech-tag">Node.js</span>
+              <span className="highlight-project-tech-tag">React</span>
+            </div>
+          </article>
+
+          <article className="highlight-project-card glass-panel">
+            <div className="highlight-project-header">
+              <span className="highlight-project-role">Role: Full-Stack Developer</span>
+              <div className="project-icon-wrapper" style={{ background: 'rgba(var(--primary-rgb), 0.05)', color: 'var(--primary)', padding: '8px', borderRadius: '4px' }}>
+                <Database size={18} />
+              </div>
+            </div>
+            <h3 className="highlight-project-title">FinSight — Bank Statement Analysis</h3>
+            <p className="highlight-project-desc">
+              Developed a financial intelligence platform that parses and analyzes bank statements, providing actionable insights, categorization, and spending trends for individuals and businesses.
+            </p>
+            <div className="highlight-project-tech">
+              <span className="highlight-project-tech-tag">Python</span>
+              <span className="highlight-project-tech-tag">AI/ML</span>
+              <span className="highlight-project-tech-tag">React</span>
               <span className="highlight-project-tech-tag">PostgreSQL</span>
             </div>
           </article>
 
           <article className="highlight-project-card glass-panel">
             <div className="highlight-project-header">
-              <span className="highlight-project-role">Role: Individual Creator</span>
+              <span className="highlight-project-role">Role: Backend Developer</span>
+              <div className="project-icon-wrapper" style={{ background: 'rgba(var(--primary-rgb), 0.05)', color: 'var(--primary)', padding: '8px', borderRadius: '4px' }}>
+                <Code size={18} />
+              </div>
+            </div>
+            <h3 className="highlight-project-title">JeeMail — Email POC</h3>
+            <p className="highlight-project-desc">
+              Proof-of-concept email platform designed for secure and efficient communication workflows, integrating custom routing, templating, and delivery tracking capabilities.
+            </p>
+            <div className="highlight-project-tech">
+              <span className="highlight-project-tech-tag">Node.js</span>
+              <span className="highlight-project-tech-tag">SMTP</span>
+              <span className="highlight-project-tech-tag">React</span>
+              <span className="highlight-project-tech-tag">REST API</span>
+            </div>
+          </article>
+
+          <article className="highlight-project-card glass-panel">
+            <div className="highlight-project-header">
+              <span className="highlight-project-role">Role: Full-Stack Developer</span>
+              <div className="project-icon-wrapper" style={{ background: 'rgba(var(--primary-rgb), 0.05)', color: 'var(--primary)', padding: '8px', borderRadius: '4px' }}>
+                <Zap size={18} />
+              </div>
+            </div>
+            <h3 className="highlight-project-title">JeeDrive & JeeMeet</h3>
+            <p className="highlight-project-desc">
+              Built a cloud-based file storage solution (JeeDrive) and a real-time video conferencing platform (JeeMeet), delivering a unified productivity suite for remote collaboration.
+            </p>
+            <div className="highlight-project-tech">
+              <span className="highlight-project-tech-tag">WebRTC</span>
+              <span className="highlight-project-tech-tag">AWS S3</span>
+              <span className="highlight-project-tech-tag">Node.js</span>
+              <span className="highlight-project-tech-tag">React</span>
+            </div>
+          </article>
+
+          <article className="highlight-project-card glass-panel">
+            <div className="highlight-project-header">
+              <span className="highlight-project-role">Role: Frontend Developer</span>
+              <div className="project-icon-wrapper" style={{ background: 'rgba(var(--primary-rgb), 0.05)', color: 'var(--primary)', padding: '8px', borderRadius: '4px' }}>
+                <Layers size={18} />
+              </div>
+            </div>
+            <h3 className="highlight-project-title">Fit&Flare Studio</h3>
+            <p className="highlight-project-desc">
+              Designed and developed a premium fashion studio web platform enabling clients to browse collections, book styling consultations, and manage wardrobe preferences online.
+            </p>
+            <div className="highlight-project-tech">
+              <span className="highlight-project-tech-tag">React</span>
+              <span className="highlight-project-tech-tag">CSS</span>
+              <span className="highlight-project-tech-tag">Node.js</span>
+              <span className="highlight-project-tech-tag">PostgreSQL</span>
+            </div>
+          </article>
+
+          <article className="highlight-project-card glass-panel">
+            <div className="highlight-project-header">
+              <span className="highlight-project-role">Role: AI Engineer</span>
               <div className="project-icon-wrapper" style={{ background: 'rgba(var(--primary-rgb), 0.05)', color: 'var(--primary)', padding: '8px', borderRadius: '4px' }}>
                 <Brain size={18} />
               </div>
             </div>
-            <h3 className="highlight-project-title">Customer Segmentation Model</h3>
+            <h3 className="highlight-project-title">AI Bot Project</h3>
             <p className="highlight-project-desc">
-              Applied K-means clustering for customer segmentation, enabling data-driven targeted marketing strategies and achieving a 20% increase in marketing effectiveness.
+              Developed an intelligent automation bot capable of handling complex workflows, integrating NLP for contextual understanding and performing multi-step task execution autonomously.
             </p>
             <div className="highlight-project-tech">
               <span className="highlight-project-tech-tag">Python</span>
-              <span className="highlight-project-tech-tag">Pandas</span>
-              <span className="highlight-project-tech-tag">Scikit-learn</span>
-              <span className="highlight-project-tech-tag">Matplotlib</span>
-              <span className="highlight-project-tech-tag">Seaborn</span>
+              <span className="highlight-project-tech-tag">NLP</span>
+              <span className="highlight-project-tech-tag">LLM</span>
+              <span className="highlight-project-tech-tag">API</span>
+            </div>
+          </article>
+
+          <article className="highlight-project-card glass-panel">
+            <div className="highlight-project-header">
+              <span className="highlight-project-role">Role: Full-Stack Developer</span>
+              <div className="project-icon-wrapper" style={{ background: 'rgba(var(--primary-rgb), 0.05)', color: 'var(--primary)', padding: '8px', borderRadius: '4px' }}>
+                <BarChart3 size={18} />
+              </div>
+            </div>
+            <h3 className="highlight-project-title">BuildEstimator</h3>
+            <p className="highlight-project-desc">
+              A comprehensive construction cost estimation platform with AI-driven quote generation, material tracking, vendor management, and project budget forecasting for contractors.
+            </p>
+            <div className="highlight-project-tech">
+              <span className="highlight-project-tech-tag">React</span>
+              <span className="highlight-project-tech-tag">Node.js</span>
+              <span className="highlight-project-tech-tag">AI/ML</span>
+              <span className="highlight-project-tech-tag">AWS</span>
+            </div>
+          </article>
+
+          <article className="highlight-project-card glass-panel">
+            <div className="highlight-project-header">
+              <span className="highlight-project-role">Role: Full-Stack Developer</span>
+              <div className="project-icon-wrapper" style={{ background: 'rgba(var(--primary-rgb), 0.05)', color: 'var(--primary)', padding: '8px', borderRadius: '4px' }}>
+                <Users size={18} />
+              </div>
+            </div>
+            <h3 className="highlight-project-title">CRM Platform</h3>
+            <p className="highlight-project-desc">
+              Built a feature-rich Customer Relationship Management system with lead tracking, pipeline management, analytics dashboards, and automated follow-up workflows for sales teams.
+            </p>
+            <div className="highlight-project-tech">
+              <span className="highlight-project-tech-tag">React</span>
+              <span className="highlight-project-tech-tag">Node.js</span>
+              <span className="highlight-project-tech-tag">MySQL</span>
+              <span className="highlight-project-tech-tag">REST API</span>
+            </div>
+          </article>
+
+          <article className="highlight-project-card glass-panel" style={{ gridColumn: 'span 2' }}>
+            <div className="highlight-project-header">
+              <span className="highlight-project-role">Role: Cloud Engineer</span>
+              <div className="project-icon-wrapper" style={{ background: 'rgba(var(--primary-rgb), 0.05)', color: 'var(--primary)', padding: '8px', borderRadius: '4px' }}>
+                <Cloud size={18} />
+              </div>
+            </div>
+            <h3 className="highlight-project-title">AWS Backend Cloud Setup</h3>
+            <p className="highlight-project-desc">
+              Architected and deployed a scalable production cloud infrastructure on AWS, configuring EC2 instances, RDS databases, API Gateway, Amplify for frontend hosting, and ECR for containerized deployments — enabling secure, highly available backend services.
+            </p>
+            <div className="highlight-project-tech">
+              <span className="highlight-project-tech-tag">AWS EC2</span>
+              <span className="highlight-project-tech-tag">AWS RDS</span>
+              <span className="highlight-project-tech-tag">API Gateway</span>
+              <span className="highlight-project-tech-tag">Amplify</span>
+              <span className="highlight-project-tech-tag">ECR</span>
+              <span className="highlight-project-tech-tag">Docker</span>
             </div>
           </article>
         </div>
