@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Fira Code', monospace;
+  
+  /* Modern Neutral Colors */
+  --bg-color: #000000;
+  --bg-grid: rgba(255, 255, 255, 0.02);
+  --card-bg: rgba(20, 21, 28, 0.6);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --text-main: #9ca3af;
+  --text-title: #f3f4f6;
+  --text-muted: #6b7280;
+  --input-bg: rgba(10, 11, 15, 0.8);
+  --terminal-bg: #11121a;
+  
+  /* Dynamic ACCENT Colors - will be updated via inline styles or class */
+  --primary: #8b5cf6;
+  --primary-rgb: 139, 92, 246;
+  --primary-glow: rgba(139, 92, 246, 0.15);
+  --secondary: #ec4899;
+  --bg-gradient: linear-gradient(to bottom, #000000 0%, #000000 100%);
+  
+  --shadow-lg: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Light mode overrides */
+.light-mode {
+  --bg-color: #f8fafc;
+  --bg-grid: rgba(0, 0, 0, 0.02);
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --card-border: rgba(0, 0, 0, 0.06);
+  --text-main: #475569;
+  --text-title: #0f172a;
+  --text-muted: #94a3b8;
+  --input-bg: #ffffff;
+  --terminal-bg: #1e293b;
+  --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  --shadow-lg: 0 10px 30px -10px rgba(15, 23, 42, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-main);
+  background-color: var(--bg-color);
+  background-image: 
+    radial-gradient(var(--bg-grid) 1px, transparent 1px),
+    var(--bg-gradient);
+  background-size: 24px 24px, 100% 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.5s ease, color 0.3s ease;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: var(--radius-sm);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Utility layout styles */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Glassmorphism helpers */
+.glass-panel {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  transition: var(--transition);
+}
+
+.glass-panel:hover {
+  border-color: rgba(var(--primary-rgb), 0.3);
+}
+
+/* Animations */
+@keyframes pulse-slow {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+    filter: blur(80px);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+    filter: blur(100px);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.95);
+    filter: blur(70px);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: var(--primary); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Backdrop Orbs */
+.orb {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  z-index: -1;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.orb-primary {
+  background-color: var(--primary);
+  top: 15%;
+  left: 10%;
+  animation: pulse-slow 15s infinite alternate;
+}
+
+.orb-secondary {
+  background-color: var(--secondary);
+  bottom: 20%;
+  right: 10%;
+  animation: pulse-slow 20s infinite alternate-reverse;
+}
